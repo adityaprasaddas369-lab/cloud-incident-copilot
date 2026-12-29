@@ -50,6 +50,16 @@ The project demonstrates an end-to-end AIOps prototype with automated testing, D
 | Testing | Python unittest |
 | Version Control | GitHub |
 
+## Application Screenshots
+
+### Cloud Monitoring Dashboard
+
+![Cloud Monitoring Dashboard](dashboard.png)
+
+### Anomaly Detection
+
+![Anomaly Detection](anomaly-detection.png)
+
 ## Architecture
 
 ```mermaid
